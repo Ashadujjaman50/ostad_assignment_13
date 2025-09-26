@@ -45,7 +45,7 @@ class Module13Assignment extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text("Assignment 13"),
-        backgroundColor: Colors.amber,
+        backgroundColor: Colors.transparent,
         centerTitle: true,
       ),
       body: LayoutBuilder(builder: (context, constraints) {
@@ -56,7 +56,7 @@ class Module13Assignment extends StatelessWidget {
          if (width < 500) {
           ratio = 0.65; // medium screen
         } else {
-          ratio = 0.85; // large screen
+          ratio = 0.80; // large screen
         }
 
         return GridView.builder(
